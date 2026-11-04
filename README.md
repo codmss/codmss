@@ -1,4 +1,4 @@
-<div align="center">👋 Hello, I'm an IT Engineer
+<div align="center"> ## 🫧 Hello, I'm an IT Engineer
 네트워크·시스템 기초를 바탕으로 웹 및 AI 서비스 개발 경험을 쌓아 가고 있습니다.
 
 Network · System · Web · AI
@@ -19,14 +19,7 @@ Network & System
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
 </p>
-📜 Certifications
-- 정보처리기사
-- SQL 개발자(SQLD)
-- 데이터분석 준전문가(ADsP)
-- 리눅스마스터 2급
-- 네트워크관리사 2급
-- 컴퓨터활용능력 2급
 
-📫 About Me
+## 📫 About Me
 네트워크와 시스템의 동작 원리를 이해하고, 문제를 분석해 해결하는 역량을 키우고 있습니다.
 웹 및 AI 서비스 개발 경험을 바탕으로 다양한 IT 환경을 이해하는 엔지니어로 성장하고자 합니다.
