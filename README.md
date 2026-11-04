@@ -1,4 +1,4 @@
-<div align="center"> ## 🫧 Hello, I'm an IT Engineer
+<div align="center"> 🫧 Hello, I'm an IT Engineer
 네트워크·시스템 기초를 바탕으로 웹 및 AI 서비스 개발 경험을 쌓아 가고 있습니다.
 
 Network · System · Web · AI
