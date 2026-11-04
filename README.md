@@ -18,22 +18,7 @@ Network & System
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-</p>🚀 Projects
-🌐 Virtual Network Configuration & Routing
-Environment: VMware · Ubuntu · Quagga · RIP · Wireshark · tcpdump
-
-🤖 AI Lecture Video Agent
-Environment: LangGraph · OpenAI API · TTS
-
-📚 Book Management System
-Environment: React · Spring Boot
-
-🚗 EV Energy Resource Management Platform
-Environment: React Native · Spring Boot
-
-🏭 Smart Factory Development
-Environment: C# · WinForms · OpenCV
-
+</p>
 📜 Certifications
 - 정보처리기사
 - SQL 개발자(SQLD)
